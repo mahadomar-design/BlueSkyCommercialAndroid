@@ -1,0 +1,18 @@
+SIDA APK LOOGU DHISO ONLINE (ANDROID STUDIO LAMA BAAHNA)
+
+1. Samee ama gal GitHub account: https://github.com
+2. Riix New repository. Magac u bixi BlueSkyCommercialAndroid. Dooro Private haddii aad rabto in source code-ku kuu gaar ahaado.
+3. Gudaha repository-ga, dooro Add file > Upload files.
+4. Soo geli DHAMMAAN files-ka ku jira folder-kan BlueSkyCommercialAndroid (oo ay ku jirto .github folder-ka). Ha soo gelin ZIP-ka oo keliya; marka hore extract garee.
+5. Riix Commit changes.
+6. Fur tab-ka Actions ee repository-ga.
+7. Dooro workflow-ka “Build Blue Sky Commercial APK”. Riix Run workflow.
+8. Sug ilaa build-ku noqdo cagaar (Success).
+9. Fur build-ka dhammaaday, hoos ka hel Artifacts, kadib soo dejiso “Blue-Sky-Energy-Commercial-APK”.
+10. Extract garee artifact ZIP-ka. Gudihiisa waxaad ka helaysaa app-debug.apk.
+11. U dir APK-ga telefoonka Android-ka, fur, kadib oggolow “Install unknown apps” haddii Android-ku ku weydiiyo.
+
+OGOW:
+- Tani waxay soo saartaa DEBUG APK loogu talagalay tijaabo iyo rakibid gudaha ah, ma aha signed release APK loogu talagalay Play Store.
+- GitHub account ayaa loo baahan yahay; build-ku wuxuu ka dhacayaa GitHub Actions cloud runner.
+- APK-gu wuxuu furayaa https://commercial.blueskyenergy.so/index.php. Haddii website-ku bixiyo 403 Forbidden, app-kuna wuxuu muujin karaa isla qaladka ilaa hosting-ka la saxo.
